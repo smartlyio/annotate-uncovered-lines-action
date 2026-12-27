@@ -12,5 +12,5 @@ inputs:
   base-ref:
     description: base branch to which to merge
 runs:
-  using: 'node24'
+  using: 'node26'
   main: 'dist/index.js'
